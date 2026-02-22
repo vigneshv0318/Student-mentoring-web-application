@@ -1,0 +1,201 @@
+// .add-student-card {
+//   background: #fff;
+//   border-radius: 14px;
+//   padding: 2rem 2.5rem;
+//   margin: 2rem auto 0 auto;
+//   box-shadow: 0 2px 8px #eef1f6;
+//   max-width: 900px;
+// }
+// h2 {
+//   margin-bottom: 1.5rem;
+//   color: #2560b9;
+//   font-size: 1.6rem;
+// }
+// .form-row {
+//   display: flex;
+//   gap: 1.5rem;
+//   margin-bottom: 1rem;
+// }
+// .form-group {
+//   display: flex;
+//   flex-direction: column;
+//   flex: 1;
+// }
+// .form-group.wide {
+//   flex: 2;
+// }
+// label {
+//   font-weight: 600;
+//   margin-bottom: 0.4rem;
+// }
+// input, select, textarea {
+//   font-size: 1rem;
+//   padding: 0.6em 0.9em;
+//   border: 1px solid #c0c7d3;
+//   border-radius: 6px;
+//   outline: none;
+// }
+// textarea {
+//   min-height: 60px;
+// }
+// .btn-add {
+//   background: #2196f3;
+//   color: #fff;
+//   border: none;
+//   font-size: 1.1rem;
+//   padding: 0.7em 2em;
+//   border-radius: 8px;
+//   cursor: pointer;
+//   margin-top: 1.2rem;
+// }
+
+
+.add-student-card {
+  max-width: 700px;
+  margin: 2rem auto;
+  padding: 2.5rem 3rem;
+  background: rgba(18, 26, 69, 0.9);
+  border-radius: 20px;
+  color: #e5eaff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-shadow: 0 10px 48px rgba(12, 44, 90, 0.8);
+}
+
+.add-student-card h2 {
+  font-weight: 700;
+  font-size: 2.2rem;
+  color: #5afad4;
+  margin-bottom: 1.8rem;
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+  flex: 1 1 100%;
+}
+
+.form-group {
+  flex: 1 1 40%;
+  min-width: 280px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group.wide {
+  flex: 1 1 100%;
+}
+
+label {
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+  font-size: 1rem;
+  color: #a3c1f9;
+}
+
+input[type="text"],
+input[type="number"],
+select,
+textarea {
+  padding: 0.65rem 1rem;
+  font-size: 1rem;
+  border-radius: 10px;
+  border: 1.5px solid #3457a8;
+  background: rgba(19, 30, 68, 0.6);
+  color: #eef4ff;
+  transition: border-color 0.25s ease-in-out;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #4fecaa;
+  background: rgba(28, 45, 92, 0.8);
+}
+
+textarea {
+  resize: vertical;
+  min-height: 90px;
+  max-height: 160px;
+  color: #d7e1ff;
+}
+
+input[formControlName="mobileNum"] {
+  letter-spacing: 1.4px;
+}
+
+input[type="file"] {
+  padding: 0.4rem;
+  border: none;
+  background: transparent;
+  color: #9fcffb;
+  cursor: pointer;
+}
+
+input[type="file"]::file-selector-button {
+  background: #3457a9;
+  color: #d9f1ff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+input[type="file"]::file-selector-button:hover {
+  background: #4fecaa;
+  color: #0f1523;
+}
+
+select {
+  cursor: pointer;
+}
+
+select option {
+  background: #1b2d6a;
+  color: #d1e2ff;
+}
+
+select option:hover {
+  background: #3569cb;
+}
+
+.mat-checkbox {
+  margin-top: 12px;
+  color: #4feaa5 !important;
+  font-weight: 600;
+}
+
+.btn-add {
+  margin-top: 2.5rem;
+  background: linear-gradient(90deg, #2afada 70%, #3558e5 130%);
+  border: none;
+  padding: 14px 34px;
+  color: white;
+  font-weight: 700;
+  font-size: 1.15rem;
+  border-radius: 14px;
+  cursor: pointer;
+  box-shadow: 0 12px 32px rgba(35, 237, 214, 0.65);
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.btn-add:hover {
+  background: linear-gradient(90deg, #3afff1, #3e61f8);
+  box-shadow: 0 18px 48px rgba(29, 239, 233, 0.85);
+}

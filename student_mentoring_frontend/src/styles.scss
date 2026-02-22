@@ -1,0 +1,90 @@
+@use '@angular/material' as mat;
+
+// Include common Angular Material styles
+@include mat.core();
+
+// Define custom color palettes
+$primary-palette: mat.define-palette(mat.$blue-palette, 500);
+$accent-palette: mat.define-palette(mat.$green-palette, 500);
+$warn-palette: mat.define-palette(mat.$red-palette, 500);
+
+// Create light theme
+$theme: mat.define-light-theme((
+  color: (
+    primary: $primary-palette,
+    accent: $accent-palette,
+    warn: $warn-palette,
+  )
+));
+
+// Include theme styles for core and all components
+@include mat.all-component-themes($theme);
+
+// Global resets and typography
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+  background-color: #fafafa;
+  color: #333;
+  line-height: 1.6;
+}
+
+// Snackbar styles
+.success-snackbar {
+  background-color: #4CAF50 !important;
+  color: white !important;
+}
+
+.error-snackbar {
+  background-color: #f44336 !important;
+  color: white !important;
+}
+
+.warning-snackbar {
+  background-color: #FF9800 !important;
+  color: white !important;
+}
+
+// Utility classes
+.text-center {
+  text-align: center;
+}
+.mt-16 {
+  margin-top: 16px;
+}
+.mb-16 {
+  margin-bottom: 16px;
+}
+.p-16 {
+  padding: 16px;
+}
+
+// Material Design shadows and rounding
+.mat-toolbar {
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.mat-card {
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  border-radius: 8px;
+}
+.mat-raised-button {
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+  &:hover {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  }
+}
+
+// Responsive tweaks
+@media (max-width: 768px) {
+  .mat-card {
+    margin: 8px;
+  }
+  .container {
+    padding: 0 16px;
+  }
+}

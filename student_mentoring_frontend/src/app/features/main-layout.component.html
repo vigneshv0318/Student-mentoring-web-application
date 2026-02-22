@@ -1,0 +1,21 @@
+<div class="main-layout">
+  <aside class="sidebar">
+    <div class="sidebar-header">
+     <span class="staff-welcome">
+  Welcome, <span class="staff-name">{{ staffName }}</span>!
+</span>
+
+    </div>
+    <nav>
+      <a routerLink="/dashboard" routerLinkActive="active">Dashboard</a>
+      <a routerLink="/students" routerLinkActive="active">My Students</a>
+      <a routerLink="/students/add" routerLinkActive="active">Add Student</a>
+      <a routerLink="/reports" routerLinkActive="active">Reports</a>
+      <a routerLink="/logout" routerLinkActive="active">Home</a>
+    </nav>
+  </aside>
+  
+  <main class="main-content">
+    <router-outlet></router-outlet>
+  </main>
+</div>

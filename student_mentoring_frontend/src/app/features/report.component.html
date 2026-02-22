@@ -1,0 +1,45 @@
+
+
+
+<div class="report-container">
+  <h1>Reports About Students </h1>
+  <div class="report-card">
+    <h2 class="card-title">
+      <span class="icon-summary">📊</span> Performance Summary
+    </h2>
+    <div class="summary-row excellent">
+      <span class="icon">🌟</span>
+      <span>
+        <b>Excellent (CGPA ≥ 8.5):</b>
+        <span class="count">{{ excellentCount }}</span> students
+      </span>
+    </div>
+    <div class="summary-row good">
+      <span class="icon">👍</span>
+      <span>
+        <b>Good (CGPA 7.0-8.4):</b>
+        <span class="count">{{ goodCount }}</span> students
+      </span>
+    </div>
+    <div class="summary-row needs">
+      <span class="icon">⚠️</span>
+      <span>
+        <b>Needs Improvement (CGPA &lt; 7.0):</b>
+        <span class="count">{{ needsImprovementCount }}</span> students
+      </span>
+    </div>
+    <div class="summary-row">
+      <span class="icon">📚</span>
+      <span>
+        <b>Total Arrears:</b> <span class="count">{{ totalArrears }}</span>
+      </span>
+    </div>
+    <div class="summary-row">
+      <span class="icon">✅</span>
+      <span>
+        <b>Students without Arrears:</b>
+        <span class="count">{{ noArrearsCount }}</span> students
+      </span>
+    </div>
+  </div>
+</div>

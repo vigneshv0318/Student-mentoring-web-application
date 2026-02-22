@@ -1,0 +1,183 @@
+ <app-header></app-header>  
+ 
+
+<div class="home-content">
+ <main class="home-container">
+  <router-outlet></router-outlet>
+    <!-- Hero Section  -->
+  <section class="hero-section">
+    <div class="hero-content">
+      <!-- <h1>Welcome to Student Mentoring System</h1>
+      <p>Empowering students through personalized mentorship and academic excellence</p> -->
+<h1 class="welcome-title">Welcome to Student Mentoring System</h1>
+<p class="welcome-subtitle">Empowering students through personalized mentorship and academic excellence</p>
+
+      <div class="stats-grid">
+        <mat-card class="stat-card">
+          <mat-card-content>
+            <div class="stat-number">254</div>
+            <div class="stat-label">Total Students</div>
+          </mat-card-content>
+        </mat-card>
+
+        <mat-card class="stat-card">
+          <mat-card-content>
+            <div class="stat-number">141</div>
+            <div class="stat-label">2nd Year Students</div>
+          </mat-card-content>
+        </mat-card>
+
+        <mat-card class="stat-card">
+          <mat-card-content>
+            <div class="stat-number">113</div>
+            <div class="stat-label">3rd Year Students</div>
+          </mat-card-content>
+        </mat-card>
+
+        <mat-card class="stat-card">
+          <mat-card-content>
+            <div class="stat-number">8 +</div>
+            <div class="stat-label">Faculty Members</div>
+          </mat-card-content>
+        </mat-card>
+
+        <mat-card class="stat-card">
+          <mat-card-content>
+            <div class="stat-number">2</div>
+            <div class="stat-label">Academic Years</div>
+          </mat-card-content>
+        </mat-card>
+
+        <mat-card class="stat-card">
+          <mat-card-content>
+            <div class="stat-number">1</div>
+            <div class="stat-label">Passed Out Batch</div>
+          </mat-card-content>
+        </mat-card>
+      </div>
+    </div>
+  </section>
+    <!-- Features Section  -->
+  <section class="features-section">
+    <div class="container">
+      <h2>System Features</h2>
+
+      <div class="features-grid">
+        <mat-card class="feature-card">
+          <mat-card-header>
+            <mat-icon mat-card-avatar>people</mat-icon>
+            <mat-card-title>Student Management</mat-card-title>
+          </mat-card-header>
+          <mat-card-content>
+            <p>Comprehensive student records management with performance tracking and feedback system.</p>
+          </mat-card-content>
+        </mat-card>
+
+        <mat-card class="feature-card">
+          <mat-card-header>
+            <mat-icon mat-card-avatar>dashboard</mat-icon>
+            <mat-card-title>Dashboard Analytics</mat-card-title>
+          </mat-card-header>
+          <mat-card-content>
+            <p>Real-time insights into student performance, CGPA trends, and mentoring effectiveness.</p>
+          </mat-card-content>
+        </mat-card>
+
+        <mat-card class="feature-card">
+          <mat-card-header>
+            <mat-icon mat-card-avatar>security</mat-icon>
+            <mat-card-title>Secure Access</mat-card-title>
+          </mat-card-header>
+          <mat-card-content>
+            <p>Role-based access control ensuring data privacy and appropriate permissions.</p>
+          </mat-card-content>
+        </mat-card>
+
+        <mat-card class="feature-card">
+          <mat-card-header>
+            <mat-icon mat-card-avatar>feedback</mat-icon>
+            <mat-card-title>Feedback System</mat-card-title>
+          </mat-card-header>
+          <mat-card-content>
+            <p>Continuous feedback mechanism between mentors and students for academic improvement.</p>
+          </mat-card-content>
+        </mat-card>
+      </div>
+    </div>
+  </section>
+
+  <!-- Access Portals  -->
+  <section class="portals-section">
+    <div class="container">
+      <h2>Access Portals</h2>
+
+      <div class="portals-grid">
+        <mat-card class="portal-card staff-portal">
+          <mat-card-header>
+            <mat-icon mat-card-avatar>admin_panel_settings</mat-icon>
+            <mat-card-title>Staff Portal</mat-card-title>
+            <mat-card-subtitle>For Faculty Members & HOD</mat-card-subtitle>
+          </mat-card-header>
+          <mat-card-content>
+            <p>Manage assigned students, track performance, provide feedback, and access analytics.</p>
+          </mat-card-content>
+          <mat-card-actions>
+            <button mat-raised-button color="primary" routerLink="/staff-login">
+              <mat-icon>login</mat-icon>
+              Staff Login
+            </button>
+          </mat-card-actions>
+        </mat-card>
+
+        <mat-card class="portal-card student-portal">
+          <mat-card-header>
+            <mat-icon mat-card-avatar>school</mat-icon>
+            <mat-card-title>Student Portal</mat-card-title>
+            <mat-card-subtitle>For Students</mat-card-subtitle>
+          </mat-card-header>
+          <mat-card-content>
+            <p>View your academic details, CGPA, feedback from mentors, and track your progress.</p>
+          </mat-card-content>
+          <mat-card-actions>
+            <button mat-raised-button color="accent" routerLink="/student-portal">
+              <mat-icon>visibility</mat-icon>
+              Student Access
+            </button>
+          </mat-card-actions>
+        </mat-card>
+      </div>
+    </div>
+  </section>
+
+     
+  <section class="dept-info-section">
+    <div class="container">
+      <mat-card class="dept-card">
+         <h2>About Department</h2>
+        <mat-card-header>
+          <mat-icon mat-card-avatar>psychology</mat-icon>
+          <mat-card-title>Department of Artificial Intelligence & Machine Learning</mat-card-title>
+        </mat-card-header>
+        <mat-card-content>
+          <p>Our mission is to provide world-class education in AI and ML, fostering innovation and research excellence. Through our comprehensive mentoring system, we ensure each student receives personalized guidance and support throughout their academic journey.</p>
+
+          <div class="dept-stats">
+            <div class="dept-stat">
+              <strong>141</strong>
+              <span>2nd Year Students</span>
+            </div>
+            <div class="dept-stat">
+              <strong>113</strong>
+              <span>3rd Year Students</span>
+            </div>
+            <div class="dept-stat">
+              <strong>4</strong>
+              <span>Staff per Year</span>
+            </div>
+          </div>
+        </mat-card-content>
+      </mat-card>
+    </div>
+  </section>
+</main>   
+</div>

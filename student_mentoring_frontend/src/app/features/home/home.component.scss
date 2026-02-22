@@ -1,0 +1,206 @@
+.home-container {
+  min-height: 100vh;
+  // background: linear-gradient(135deg, #ea6666 0%, #93a24b 100%);
+}
+
+:host {
+  display: block;
+  min-height: 100vh;
+  // Remove any old background gradient/color
+  background: url('/assets/college-bg.jpg') no-repeat center center fixed;
+  filter: brightness(0.95) contrast(1.1);
+  background-size: cover;
+}
+// :host::before {
+//   content: "";
+//   position: fixed;
+//   inset: 0;
+//   background: rgba(40,60,120,0.32); // adjust opacity as needed
+//   pointer-events: none;
+// }
+
+.welcome-title {
+  color: #111 !important;   // makes the heading black; use !important to override previous white.
+  text-shadow: none;        // remove any text-shadow if present
+}
+
+.welcome-subtitle {
+  color: #111 !important;   // makes the subtitle black
+  text-shadow: none;
+}
+
+
+
+.hero-section {
+  padding: 80px 20px;
+  text-align: center;
+  color: white;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  font-weight: 300;
+  margin-bottom: 1rem;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 3rem;
+  opacity: 0.9;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.stat-card {
+  text-align: center;
+}
+
+.stat-number {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #2196F3;
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  color: #666;
+  margin-top: 0.5rem;
+}
+
+.features-section,
+.portals-section,
+.dept-info-section {
+  padding: 60px 20px;
+  // background: white;
+}
+
+// .features-section {
+//   // background: #f5f5f5;
+// }
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.container h2 {
+  text-align: center;
+  margin-bottom: 3rem;
+  color: #333;
+}
+
+.features-grid {
+  display: grid;
+  
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+// .container{
+//   // min-height: 100vh;
+//    background: linear-gradient(135deg, #ea6666 0%, #93a24b 100%);
+
+// }
+
+.feature-card {
+  transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+
+.portals-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 3rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.portal-card {
+  text-align: center;
+}
+
+.staff-portal mat-card-header {
+  background: linear-gradient(45deg, #2196F3, #21CBF3);
+  color: white;
+  margin: -24px -24px 16px -24px;
+  padding: 24px;
+  border-radius: 4px 4px 0 0;
+}
+
+.student-portal mat-card-header {
+  background: linear-gradient(45deg, #4CAF50, #8BC34A);
+  color: white;
+  margin: -24px -24px 16px -24px;
+  padding: 24px;
+  border-radius: 4px 4px 0 0;
+}
+
+.dept-card {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.dept-stats {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid #eee;
+}
+
+.dept-stat {
+  text-align: center;
+}
+
+.dept-stat strong {
+  display: block;
+  font-size: 1.5rem;
+  color: #2196F3;
+}
+
+.dept-stat span {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .portals-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.home-content {
+  position: relative;
+  z-index: 1;
+  padding: 0 0 80px 0;
+  background: rgba(255,255,255,0.23);
+  backdrop-filter: blur(2.5px);
+  border-radius: 0 0 28px 28px;
+  box-shadow: 0 8px 48px #b5b5ef1c, 0 1.5px 12px #deddf555;
+}
+.mat-card, .feature-card {
+  box-shadow: 0 5px 32px 0 rgba(40,62,74,0.13), 0 1.5px 8px rgba(64,100,150,0.10);
+  background: rgba(255,255,255,0.93);
+  border-radius: 18px;
+  transition: transform 0.15s, box-shadow 0.17s;
+}
+.mat-card:hover, .feature-card:hover {
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 8px 48px #b5b5ef44, 0 2px 16px #deddf588;
+}

@@ -1,0 +1,31 @@
+<div class="dashboard-header">
+  <!-- <span class="welcome-msg">Welcome, {{staffName}}!</span> -->
+</div>
+<h1>Dashboard Overview</h1>
+
+<div class="dashboard-cards">
+  <div class="overview-card">
+    <div class="card-value">{{studentCount}} <span style="font-size:.6em; color:#73cac5;">👨‍🎓</span></div>
+    <div class="card-label">My Students</div>
+  </div>
+  <div class="overview-card">
+    <div class="card-value">{{avgCGPA}} <span style="font-size:.6em; color:#f7bb47;">📊</span></div>
+    <div class="card-label">Average CGPA</div>
+  </div>
+  <div class="overview-card">
+    <div class="card-value">{{studentsWithArrears}} <span style="font-size:.6em; color:#ff6872;">❌</span></div>
+    <div class="card-label">Students with Arrears</div>
+  </div>
+</div>
+
+<div class="activity-area">
+  <h2>Recent Activities</h2>
+  <ng-container *ngIf="recentActivities && recentActivities.length > 0; else noActivities">
+  <div *ngFor="let activity of recentActivities" class="activity-entry">
+    {{activity}}
+  </div>
+   </ng-container>
+  <ng-template #noActivities>
+    <div class="activity-entry">No activities available.</div>
+  </ng-template>
+</div>

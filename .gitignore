@@ -1,0 +1,11 @@
+﻿student_mentoring_frontend/.angular/cache/
+
+# Dependencies
+**/node_modules/
+
+# Build outputs
+student_mentoring_frontend/dist/
+student_mentoring_frontend/.angular/
+
+# Environment files
+student_mentoring_backend/.env

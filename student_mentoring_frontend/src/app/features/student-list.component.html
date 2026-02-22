@@ -1,0 +1,76 @@
+<div class="dashboard-layout">
+
+  <main class="main-content">
+    <router-outlet></router-outlet>
+    <h2>My Students</h2>
+<div class="table-responsive"></div>
+    <table class="student-table">
+      <thead>
+        <tr>
+          <th>Register Number</th>
+          <th>Name</th>
+          <th>Year</th>
+          <th>Mobile</th>
+          <th>10th Mark (%)</th>
+          <th>12th Mark (%)</th>
+          <th>Extracurricular</th>
+          <th>Course Completion</th>
+          <th>Certificates</th>
+          <th>CGPA</th>
+          <th>Arrears</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let student of students">
+          <td>{{ student.registerNum }}</td>
+          <td>{{ student.name }}</td>
+          <td>
+            {{
+              student.year === 1 ? '1st Year' :
+              student.year === 2 ? '2nd Year' :
+              student.year === 3 ? '3rd Year' :
+              student.year === 4 ? '4th Year' :
+              student.year
+            }}
+          </td>
+          <td>{{ student.mobileNum }}</td>
+          <td>{{ student.mark_10th?  (student.mark_10th | number: '1.2-2') + '%' : '-' }}</td>
+          <td>{{ student.mark_12th ? (student.mark_12th | number: '1.2-2') + '%' : '-' }}</td>
+          <td>{{ student.extracurricular_interested ? 'Yes' : 'No' }}</td>
+          <td>
+  <a *ngIf="student.course_completion_image" [href]="student.course_completion_image" target="_blank">
+    View Certificate
+  </a>
+  <span *ngIf="!student.course_completion_image">-</span>
+</td>
+          <td>
+  <a *ngIf="student.extracurricular_certificates_image" [href]="student.extracurricular_certificates_image" target="_blank">
+    View Certificate
+  </a>
+  <span *ngIf="!student.extracurricular_certificates_image">-</span>
+</td>
+ 
+
+
+          <td>
+            <span [ngClass]="student.cgpa >= 8 ? 'c-green' : 'c-orange'">{{ student.cgpa }}</span>
+          </td>
+          <td>
+            <span [ngClass]="student.noOfArrears === 0 ? 'a-green' : 'a-orange'">{{ student.noOfArrears }}</span>
+          </td>
+          <td>
+            <button class="btn-edit" (click)="editStudent(student)">Edit</button>
+            <button class="btn-delete" (click)="deleteStudent(student)">Delete</button>
+          </td>
+        </tr>
+
+        <tr *ngIf="!students || students.length === 0">
+          <td colspan="12" class="no-data">No students available.</td>
+        </tr>
+      </tbody>
+
+    </table>
+  </main>
+</div>

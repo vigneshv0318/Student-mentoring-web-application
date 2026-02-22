@@ -1,0 +1,66 @@
+ .header-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+    }
+
+
+    .logo-section {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo-icon {
+      font-size: 32px;
+      height: 32px;
+      width: 32px;
+    }
+
+    .dept-info h1 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 500;
+    }
+
+    .dept-info span {
+      font-size: 12px;
+      opacity: 0.8;
+    }
+
+    .nav-section {
+      display: flex;
+      gap: 8px;
+    }
+
+    .nav-section a.active {
+      background-color: rgba(255, 255, 255, 0.1);
+    }
+
+    .user-section {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .user-name {
+      font-weight: 300;
+    }
+   
+    mat-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+nav a[mat-button] {
+  margin-left: 12px;
+  color: rgb(250, 247, 247);
+  text-decoration: none;
+  font-weight: 100;
+  font-size: 1rem;
+}
+nav a[mat-button]:hover {
+  background-color: rgba(12, 12, 12, 0.925);
+}

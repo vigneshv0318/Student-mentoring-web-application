@@ -1,0 +1,133 @@
+<!-- <div class="edit-student-modal">
+  <h2>Edit Student</h2>
+  <form [formGroup]="studentForm" (ngSubmit)="updateStudent()">
+    <div class="row">
+      <div>
+        <label>Register Number</label>
+        <input formControlName="registerNum" />
+      </div>
+      <div>
+        <label>Student Name</label>
+        <input formControlName="name" />
+      </div>
+    </div>
+    <div class="row">
+      <div>
+        <label>Year</label>
+        <select formControlName="year">
+          <option value="1">1st Year</option>
+          <option value="2">2nd Year</option>
+          <option value="3">3rd Year</option>
+          <option value="4">4th Year</option>
+        </select>
+      </div>
+      <div>
+        <label>Mobile Number</label>
+        <input formControlName="mobileNum" />
+      </div>
+    </div>
+    <div class="row">
+      <div>
+        <label>CGPA</label>
+        <input formControlName="cgpa" type="number" step="0.1" />
+      </div>
+      <div>
+        <label>Number of Arrears</label>
+        <input formControlName="noOfArrears" type="number" />
+      </div>
+    </div>
+    <div>
+      <label>Feedback</label>
+      <textarea formControlName="feedback" rows="3"></textarea>
+    </div>
+    <div class="btn-row">
+      <button type="button" (click)="cancel()">Cancel</button>
+      <button type="submit" [disabled]="!studentForm.valid">Update Student</button>
+    </div>
+  </form>
+</div> -->
+
+<div class="edit-student-modal">
+  <h2>Edit Student</h2>
+  <form [formGroup]="studentForm" (ngSubmit)="updateStudent()">
+    <div class="row">
+      <div>
+        <label>Register Number</label>
+        <input formControlName="registerNum" />
+      </div>
+      <div>
+        <label>Student Name</label>
+        <input formControlName="name" />
+      </div>
+    </div>
+    
+    <div class="row">
+      <div>
+        <label>Year</label>
+        <select formControlName="year">
+          <option value="1">1st Year</option>
+          <option value="2">2nd Year</option>
+          <option value="3">3rd Year</option>
+          <option value="4">4th Year</option>
+        </select>
+      </div>
+      <div>
+        <label>Mobile Number</label>
+        <input formControlName="mobileNum" />
+      </div>
+    </div>
+
+    <div class="row">
+      <div>
+        <label>CGPA</label>
+        <input formControlName="cgpa" type="number" step="0.1" />
+      </div>
+      <div>
+        <label>Number of Arrears</label>
+        <input formControlName="noOfArrears" type="number" />
+      </div>
+    </div>
+
+    <div class="row">
+      <div>
+        <label>10th Mark (%)</label>
+        <input formControlName="mark_10th" type="number" step="0.01" />
+      </div>
+      <div>
+        <label>12th Mark (%)</label>
+        <input formControlName="mark_12th" type="number" step="0.01" />
+      </div>
+    </div>
+
+    <div class="row">
+      <div>
+        <label>Extracurricular</label>
+        <select formControlName="extracurricular_interested">
+          <option value="true">Yes</option>
+          <option value="false">No</option>
+        </select>
+      </div>
+      <div>
+        <label>Course Completion</label>
+        <input formControlName="course_completion_image" type="text" />
+      </div>
+    </div>
+
+    <div class="row">
+      <div>
+        <label>Certificates</label>
+        <input formControlName="extracurricular_certificates_image" type="text" />
+      </div>
+      <div>
+        <label>Feedback</label>
+        <textarea formControlName="feedback" rows="3"></textarea>
+      </div>
+    </div>
+
+    <div class="btn-row">
+      <button type="button" (click)="cancel()">Cancel</button>
+      <button type="submit" [disabled]="!studentForm.valid">Update Student</button>
+    </div>
+  </form>
+</div>
+
